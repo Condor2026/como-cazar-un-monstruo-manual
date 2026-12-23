@@ -1,8 +1,20 @@
 # 🔍 Cómo cazar a un monstruo — Manual de Investigación Forense Aplicada
 
-[![Licencia: CC BY-NC-SA 4.0](https://img.shields.io/badge/Licencia-CC%20BY--NC--SA%204.0-lightgrey.svg)](https://creativecommons.org/licenses/by-nc-sa/4.0/)
 [![Estado: En desarrollo](https://img.shields.io/badge/Estado-En%20desarrollo-yellow.svg)]()
-[![GitHub Repo](https://img.shields.io/badge/GitHub-Repositorio-black?logo=github)](https://github.com/tu-usuario/como-cazar-un-monstruo-manual)
+[![GitHub Repo](https://img.shields.io/badge/GitHub-Repositorio-black?logo=github)](https://github.com/Condor2026/como-cazar-un-monstruo-manual)
+[![CTI](https://img.shields.io/badge/CTI-Inteligencia%20de%20Amenazas-blue.svg)]()
+
+[![OSINT](https://img.shields.io/badge/OSINT-Investigacion%20Abierta-informational.svg)]()
+[![Ciberdelincuencia](https://img.shields.io/badge/Ciberdelincuencia-Organizada-black.svg)]()
+[![Ransomware](https://img.shields.io/badge/Ransomware-Amenazas-critical.svg)]()
+[![APT](https://img.shields.io/badge/APT-Actores%20Avanzados-orange.svg)]()
+[![Ciberespionaje](https://img.shields.io/badge/Ciberespionaje-Inteligencia-darkblue.svg)]()
+[![Amenazas Hibridas](https://img.shields.io/badge/Amenazas%20Hibridas-Geopolitica-purple.svg)]()
+[![Geopolitica](https://img.shields.io/badge/Geopolitica-Analisis-yellow.svg)]()
+[![Cibercrimen Financiero](https://img.shields.io/badge/Cibercrimen%20Financiero-Analisis-green.svg)]()
+[![Supply Chain](https://img.shields.io/badge/Supply%20Chain-Security-blue.svg)]()
+[![IOC](https://img.shields.io/badge/IOC-Indicators-blueviolet.svg)]()
+[![Analisis de Riesgos](https://img.shields.io/badge/Analisis%20de%20Riesgos-CTI-success.svg)]()
 
 <p align="center">
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=28&duration=3000&pause=500&color=00FF00&center=true&vCenter=true&width=700&lines=Manual+de+Investigaci%C3%B3n+Forense;Periodismo+de+Investigaci%C3%B3n+%C3%89tico;Basado+en+el+caso+Llu%C3%ADs+Gros;Justicia+y+Verdad+como+objetivo;Anonimato+y+protecci%C3%B3n+como+escudo" alt="Typing animation" />
